@@ -11,6 +11,6 @@ The workshop welcomes interdisciplinary contributions spanning medical devices, 
 
 ## Official workshop website
 
-[Visit the workshop website](https://sahil1301290.github.io/fmi-workshop/)
+[Visit the workshop website](https://sahil301290.github.io/fmi-workshop/)
 
 For the programme, speakers, registration, research themes and participation opportunities, please refer to the workshop website.
